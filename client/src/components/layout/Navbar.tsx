@@ -18,9 +18,13 @@ export function Navbar() {
         </Link>
 
         <div className="hidden md:flex items-center gap-8">
+          <a href="#" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Home</a>
           <a href="#features" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Features</a>
+          <a href="#solutions" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Solutions</a>
           <a href="#how-it-works" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">How it Works</a>
           <a href="#testimonials" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Testimonials</a>
+          <a href="#pricing" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Pricing</a>
+          <a href="#contact" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Contact Us</a>
         </div>
 
         <div className="flex items-center gap-4">
